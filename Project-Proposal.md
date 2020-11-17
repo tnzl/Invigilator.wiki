@@ -6,7 +6,7 @@ COVID-19 has shifted paradigms to online solutions especially in education. This
 
 The invigilator will be able to monitor the student's video feed in real-time and generate warnings based on the tasks mentioned below. This will significantly reduce the load on human invigilators. It will generate warnings but there will always be a need for a human to make decisions based on information processed by the Invigilator. 
 
-The invigilator can drastically reduce the cost of conducting exams by increasing the number of students a teacher can invigilate in an exam. Hence, the cut in the cost of conducting exams.
+The invigilator can drastically reduce the cost of conducting exams by increasing the number of students a teacher can invigilate in an exam.
 
 ****Tasks(Model Predictions):****
 The convolutional neural network-based hydra-net model will predict the following tasks:
