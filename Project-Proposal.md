@@ -1,17 +1,19 @@
 ****Problem Statement:****
 
-COVID-19 has shifted paradigms to online solutions especially in education. This project, Invigilator is aimed at the biggest issue of online education i.e exams. The Invigilator is an AI proctor with an aim to: 
+COVID-19 has shifted paradigms to online solutions especially in education. This project, Invigilator is aimed at the biggest issue of online education i.e fair exams. The Invigilator is an AI proctor with an aim to: 
  
 **"Generate warnings about actions that are indicative of unfair means and perform tasks expected of an exam invigilator"**
 
-Research in the past few years has been more focused on reducing the size of the models in every aspect(time, memory, computation, data). The project is also focused on the same direction so as to make it available even on mobile devices.
+Invigilator will be able to monitor the student's video feed in real-time and generate warnings based on the tasks mentioned below. This will significantly reduce the load on human invigilators. It will generate warnings but there will always be a need for a human to make decisions based on information processed by the Invigilator. 
+
+Invigilator can drastically reduce the cost of conducting exams by increasing the number of students a teacher can invigilate in an exam. Hence, the cut in the cost of conducting exams.
 
 ****Tasks(Model Predictions):****
 1. Number of people in the frame 
 2. Bounding box
 3. Direction of face, aka gaze = roll + pitch + yaw
-4. Person's id periodicallyGender maybe
-5. Emotions like happy, angry, surprised, etc.
+4. Person's id periodically
+5. Emotions like confused, angry, surprised, etc.
 6. Anti-spoofing
 7. Gender maybe
 
@@ -19,6 +21,9 @@ Research in the past few years has been more focused on reducing the size of the
 1. Feature extraction using a pre-trained backbone.
 2. Predict multiple tasks as mentioned above.
 3. Deploy algorithms to process the above predictions to generate warnings.
+
+
+ML Research in the past few years has been more focused on reducing the size of the models in every aspect(time, memory, computation, data). The project is also focused on the same direction so as to make it available even on mobile devices.
 
 ****Issues**:**
 1. High inference time.
