@@ -26,6 +26,8 @@ The convolutional neural network-based hydra-net model will predict the followin
 ML Research in the past few years has been more focused on reducing the size of the models in every aspect(time, memory, computation, data). The project is also focused on the same direction so as to make it available even on mobile devices.
 
 ****Issues**:**
+At present most of the online exam proctoring systems instead of monitoring students in real-time perform basic face recognition in regular intervals(5sec) because of the large computation requirement of algorithms. 
+Some of the main issues are:
 1. High inference time i.e not real-time invigilation.
 2. Computationally very expensive to deploy.
 3. False positives should be very low so as not to disturb students. 
@@ -35,4 +37,4 @@ ML Research in the past few years has been more focused on reducing the size of 
 2. Model optimization to reduce inference time and computation cost.
 3. 2020 has presented a situation which is a stimulus to the online exam problem hence an opportunity to stitch the vast amount of research already done about each task mentioned above and implement an optimized model with the state of the art practices. 
 
-This is an aspect in which many online education platforms can improve upon and move towards a greater goal where teachers do what they do the best, teaching and the rest of the responsibilities are automated.
+This is an aspect in which many online education platforms can improve upon and move towards a greater goal where teachers do what they do the best, teaching and the rest of their responsibilities are automated.
